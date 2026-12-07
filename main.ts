@@ -1,9 +1,12 @@
 // Coral Tide Market — the hand-in program for this entry (Node 22, stdlib only).
 // The game is this directory's game/ folder: plain static files a desktop
 // browser loads offline (game/index.html and its classic scripts, no library,
-// no network request). This program copies game/ and screenshots/ from beside
-// itself into the output directory and writes /output/dossier.json, the
-// summary the judge reads, using the vendored make.fun library.
+// no network request). The entry itself is a point-and-click tale: Mara the
+// trader catches a coral trout with net and bait, then trades the fish to Old
+// Bram the fisher for the brass key to his hut. This program copies game/ and
+// screenshots/ from beside itself into the output directory and writes
+// /output/dossier.json, the summary the judge reads, using the vendored
+// make.fun library.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
