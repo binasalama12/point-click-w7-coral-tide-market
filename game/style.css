@@ -1,0 +1,23 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #06222b;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  touch-action: none;
+  cursor: default;
+  background: #06222b;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
